@@ -2,8 +2,8 @@
 
 *A web app that turns your feelings into Spotify playlists.*
 
-![Playlist Generator](https://imgur.com/a/tyVcrl0)
-![Main Page](https://imgur.com/a/zcvsDDS)
+![Playlist Generator](https://i.imgur.com/me3MXR6.png)
+![Main Page](https://i.imgur.com/DUz7Jbo.png)
 ---
 
 ##  Introduction
